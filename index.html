@@ -1,0 +1,1317 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>15a13 色母_色母粒配色方案_塑料着色助剂选型</title>
+<meta name="description" content="15a13 色母是塑料着色常用的高浓度色母粒牌号，页面整理其配色参数、载体适配、耐温耐迁移表现、批次检验方法与选型替代方案，适合注塑、挤出和吹膜工艺的配色工程师与采购人员参考。">
+<meta name="keywords" content="色母粒配色,塑料着色助剂,高浓度色母,注塑色母选型,色母载体树脂">
+<style>
+:root{
+  --ink:#12181d;
+  --ink-2:#2b3540;
+  --muted:#66727e;
+  --line:#e2e6ea;
+  --line-2:#eef1f4;
+  --bg:#f6f7f8;
+  --panel:#ffffff;
+  --brand:#0f5c4a;
+  --brand-2:#12806a;
+  --brand-soft:#e6f2ef;
+  --accent:#c8541a;
+  --accent-soft:#fbeee6;
+  --radius:12px;
+  --radius-sm:8px;
+  --shadow:0 1px 2px rgba(18,24,29,.05),0 6px 20px rgba(18,24,29,.06);
+  --shadow-sm:0 1px 2px rgba(18,24,29,.05);
+  --sticky-h:96px;
+  --max:1340px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:var(--font);color:var(--ink);background:var(--bg);
+  font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700;letter-spacing:.2px}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+/* ---------- sticky shell ---------- */
+.sticky-shell{position:sticky;top:0;z-index:60}
+.notice{
+  background:linear-gradient(90deg,#0f5c4a,#157a62 60%,#0f5c4a);
+  color:#eaf6f2;font-size:12.5px;letter-spacing:.2px;
+}
+.notice-in{
+  max-width:var(--max);margin:0 auto;padding:7px 20px;
+  display:flex;gap:12px;align-items:center;flex-wrap:wrap;
+}
+.notice b{color:#fff;font-weight:700}
+.notice .dot{width:5px;height:5px;border-radius:50%;background:#7fe0c6;flex:none}
+.notice .sp{flex:1}
+.notice a{color:#c9f0e5;border-bottom:1px dashed rgba(201,240,229,.5)}
+.notice a:hover{color:#fff}
+
+header.site{
+  background:rgba(255,255,255,.96);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.head-in{
+  max-width:var(--max);margin:0 auto;padding:0 20px;height:62px;
+  display:flex;align-items:center;gap:22px;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand-mark{width:34px;height:34px;flex:none}
+.brand-txt{display:flex;flex-direction:column;line-height:1.1}
+.brand-txt strong{font-size:16.5px;letter-spacing:.4px}
+.brand-txt span{font-size:10.5px;color:var(--muted);letter-spacing:1.4px;text-transform:uppercase}
+nav.main{display:flex;gap:2px;flex:1;flex-wrap:wrap}
+nav.main a{
+  padding:7px 11px;font-size:13.5px;color:var(--ink-2);border-radius:7px;
+  transition:background .15s,color .15s;
+}
+nav.main a:hover{background:var(--brand-soft);color:var(--brand)}
+.head-tools{display:flex;align-items:center;gap:10px;flex:none}
+.searchbox{
+  display:flex;align-items:center;gap:6px;background:var(--line-2);
+  border:1px solid var(--line);border-radius:8px;padding:4px 8px;
+}
+.searchbox input{
+  border:0;background:transparent;font-size:13px;width:132px;outline:none;color:var(--ink);
+}
+.searchbox input::placeholder{color:#9aa4ae}
+.searchbox button{
+  border:0;background:var(--brand);color:#fff;border-radius:6px;
+  font-size:12px;padding:4px 9px;cursor:pointer;
+}
+.btn-quote{
+  background:var(--ink);color:#fff;font-size:13px;padding:8px 14px;border-radius:8px;
+  border:0;cursor:pointer;white-space:nowrap;
+}
+.btn-quote:hover{background:#000}
+
+/* ---------- hero ---------- */
+.hero{
+  background:
+    radial-gradient(1000px 380px at 82% -10%,#d9ece6 0%,rgba(217,236,230,0) 70%),
+    linear-gradient(180deg,#fbfcfc,#f4f6f6);
+  border-bottom:1px solid var(--line);
+}
+.hero-in{
+  max-width:var(--max);margin:0 auto;padding:44px 20px 40px;
+  display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:48px;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:7px;font-size:12px;letter-spacing:1.2px;
+  color:var(--brand);background:var(--brand-soft);border:1px solid #cfe6df;
+  padding:4px 10px;border-radius:99px;margin-bottom:16px;
+}
+.hero h1{
+  font-size:clamp(30px,4vw,46px);letter-spacing:1px;color:var(--ink);
+  font-weight:800;
+}
+.hero .lead{
+  margin-top:14px;font-size:15px;color:var(--ink-2);max-width:540px;line-height:1.85;
+}
+.hero .lead em{font-style:normal;color:var(--brand);font-weight:600;border-bottom:2px solid #bfe0d7}
+.hero-actions{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:7px;padding:10px 18px;border-radius:9px;
+  font-size:14px;font-weight:600;border:1px solid transparent;cursor:pointer;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:#0b4a3c}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:#c6cdd4}
+.hero-meta{
+  display:flex;gap:26px;margin-top:28px;flex-wrap:wrap;
+  border-top:1px dashed var(--line);padding-top:16px;
+}
+.hero-meta div{display:flex;flex-direction:column}
+.hero-meta b{font-size:19px;color:var(--brand);letter-spacing:.5px}
+.hero-meta span{font-size:11.5px;color:var(--muted);letter-spacing:.4px}
+
+/* hero visual */
+.hero-visual{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:18px;
+  box-shadow:var(--shadow);padding:18px;overflow:hidden;
+}
+.hv-head{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;color:var(--muted);letter-spacing:.6px}
+.hv-head b{color:var(--ink);letter-spacing:0}
+.chip-row{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:14px}
+.chip{
+  height:46px;border-radius:7px;position:relative;border:1px solid rgba(0,0,0,.06);
+  display:flex;align-items:flex-end;justify-content:center;padding-bottom:3px;
+  font-size:9.5px;color:rgba(255,255,255,.92);letter-spacing:.3px;font-weight:600;
+}
+.chip.dark{color:rgba(255,255,255,.9)}
+.hv-scale{
+  margin-top:16px;height:12px;border-radius:6px;
+  background:linear-gradient(90deg,#f2c9a8,#e0a273,#c8541a,#8f3410,#4a1c0a);
+  border:1px solid rgba(0,0,0,.06);
+}
+.hv-axis{display:flex;justify-content:space-between;font-size:10px;color:var(--muted);margin-top:5px}
+.hv-spec{
+  margin-top:16px;display:grid;grid-template-columns:repeat(2,1fr);gap:8px;
+}
+.hv-spec div{
+  background:var(--line-2);border-radius:8px;padding:8px 10px;
+  display:flex;justify-content:space-between;font-size:11.5px;
+}
+.hv-spec span{color:var(--muted)}
+.hv-spec b{color:var(--ink);font-variant-numeric:tabular-nums}
+.hv-tag{
+  position:absolute;right:-28px;top:26px;transform:rotate(38deg);
+  background:var(--accent);color:#fff;font-size:10.5px;letter-spacing:2px;
+  padding:4px 40px;font-weight:700;
+}
+
+/* ---------- layout ---------- */
+.wrap{max-width:var(--max);margin:0 auto;padding:32px 20px 0}
+.layout{display:grid;grid-template-columns:186px minmax(0,1fr) 262px;gap:26px;align-items:start}
+
+aside.chan{
+  position:sticky;top:calc(var(--sticky-h) + 16px);
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 12px;box-shadow:var(--shadow-sm);
+}
+.chan h2{font-size:12px;letter-spacing:1.5px;color:var(--muted);font-weight:700;padding:0 8px 8px;border-bottom:1px solid var(--line-2);margin-bottom:6px}
+.chan a{
+  display:flex;align-items:center;justify-content:space-between;gap:6px;
+  padding:7px 8px;border-radius:7px;font-size:13.5px;color:var(--ink-2);
+}
+.chan a small{font-size:10.5px;color:#9aa4ae;font-variant-numeric:tabular-nums}
+.chan a:hover{background:var(--brand-soft);color:var(--brand)}
+.chan a.active{background:var(--brand);color:#fff}
+.chan a.active small{color:#bfe6db}
+
+aside.side{display:flex;flex-direction:column;gap:18px;position:sticky;top:calc(var(--sticky-h) + 16px)}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow-sm);
+}
+.card-h{
+  padding:13px 16px;border-bottom:1px solid var(--line-2);
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+}
+.card-h h2,.card-h h3{font-size:14px;letter-spacing:.4px}
+.card-h .more{font-size:11.5px;color:var(--muted)}
+.card-b{padding:14px 16px}
+
+.rank li{display:flex;gap:9px;padding:8px 0;border-bottom:1px dashed var(--line-2);font-size:13px}
+.rank li:last-child{border-bottom:0}
+.rank .n{
+  width:18px;height:18px;flex:none;border-radius:5px;background:var(--line-2);color:var(--muted);
+  font-size:11px;display:grid;place-items:center;font-weight:700;margin-top:2px;
+}
+.rank li:nth-child(1) .n,.rank li:nth-child(2) .n,.rank li:nth-child(3) .n{background:var(--brand);color:#fff}
+.rank .t{flex:1;min-width:0}
+.rank .t b{display:block;font-weight:600;font-size:13px;line-height:1.45}
+.rank .t span{font-size:11px;color:var(--muted)}
+.rank .v{font-size:11px;color:var(--accent);font-weight:700;font-variant-numeric:tabular-nums;flex:none}
+
+.upd li{padding:8px 0;border-bottom:1px dashed var(--line-2);font-size:12.5px;display:flex;gap:8px}
+.upd li:last-child{border-bottom:0}
+.upd time{color:var(--muted);flex:none;font-variant-numeric:tabular-nums;font-size:11.5px}
+.upd b{font-weight:600;color:var(--ink-2)}
+
+.side-note{
+  background:linear-gradient(160deg,#103f34,#0f5c4a);color:#dff2ec;
+  border-radius:var(--radius);padding:16px;font-size:12.5px;line-height:1.8;
+  border:1px solid #0b4a3c;
+}
+.side-note b{color:#fff;display:block;font-size:13.5px;margin-bottom:6px;letter-spacing:.4px}
+.side-note a{color:#9fe4d1;border-bottom:1px dashed rgba(159,228,209,.5)}
+
+main{min-width:0}
+section.sec{margin-bottom:30px;scroll-margin-top:calc(var(--sticky-h) + 14px)}
+.sec-h{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:14px;flex-wrap:wrap}
+.sec-h h2{font-size:20px;letter-spacing:.5px;position:relative;padding-left:12px}
+.sec-h h2::before{
+  content:"";position:absolute;left:0;top:6px;bottom:6px;width:4px;border-radius:2px;
+  background:linear-gradient(180deg,var(--brand),var(--brand-2));
+}
+.sec-h p{font-size:12.5px;color:var(--muted);max-width:520px}
+
+/* overview */
+.overview{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 26px;box-shadow:var(--shadow-sm);
+}
+.overview p+p{margin-top:12px}
+.overview strong{color:var(--brand);font-weight:700}
+.overview .kv{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px;padding-top:16px;
+  border-top:1px dashed var(--line);
+}
+.overview .kv div{background:var(--line-2);border-radius:8px;padding:10px 12px}
+.overview .kv span{display:block;font-size:11px;color:var(--muted);letter-spacing:.4px}
+.overview .kv b{font-size:14px;color:var(--ink)}
+
+/* grid cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.pcard{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow-sm);
+  transition:transform .18s,box-shadow .18s,border-color .18s;
+}
+.pcard:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:#cfd8de}
+.pcard .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:#eef1f3}
+.pcard .thumb img{width:100%;height:100%;object-fit:cover}
+.pcard .badge{
+  position:absolute;left:10px;top:10px;background:rgba(12,32,27,.82);color:#dff2ec;
+  font-size:10.5px;padding:3px 8px;border-radius:5px;letter-spacing:.5px;backdrop-filter:blur(4px);
+}
+.pcard .body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.pcard h3{font-size:14.5px;line-height:1.45}
+.pcard h3 em{font-style:normal;color:var(--accent)}
+.pcard .desc{font-size:12.5px;color:var(--muted);line-height:1.7;flex:1}
+.tags{display:flex;gap:5px;flex-wrap:wrap}
+.tag{
+  font-size:10.5px;padding:2px 7px;border-radius:4px;background:var(--brand-soft);
+  color:var(--brand);letter-spacing:.3px;border:1px solid #d5e9e3;
+}
+.tag.warm{background:var(--accent-soft);color:var(--accent);border-color:#f3dccd}
+.tag.gray{background:var(--line-2);color:var(--muted);border-color:var(--line)}
+.pcard .foot{
+  display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--muted);
+  border-top:1px solid var(--line-2);padding-top:9px;font-variant-numeric:tabular-nums;
+}
+.pcard .foot b{color:var(--accent);font-weight:700}
+
+/* filter */
+.filter-bar{
+  display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px;align-items:center;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:10px 14px;
+}
+.filter-bar span.lb{font-size:12px;color:var(--muted);letter-spacing:.6px;margin-right:2px}
+.fbtn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  font-size:12.5px;padding:5px 12px;border-radius:99px;cursor:pointer;transition:.15s;
+}
+.fbtn:hover{border-color:#c6cdd4}
+.fbtn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.filter-empty{
+  display:none;padding:22px;text-align:center;font-size:13px;color:var(--muted);
+  background:var(--panel);border:1px dashed var(--line);border-radius:var(--radius);
+}
+.filter-empty.show{display:block}
+
+/* updates list */
+.updates{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:6px 18px;box-shadow:var(--shadow-sm);
+}
+.updates li{
+  display:grid;grid-template-columns:74px minmax(0,1fr) auto;gap:14px;align-items:baseline;
+  padding:11px 0;border-bottom:1px dashed var(--line-2);font-size:13px;
+}
+.updates li:last-child{border-bottom:0}
+.updates time{font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.updates .txt b{font-weight:600}
+.updates .txt span{color:var(--muted);font-size:12.5px}
+.updates .st{font-size:10.5px;color:var(--brand);background:var(--brand-soft);padding:2px 8px;border-radius:4px;flex:none;border:1px solid #d5e9e3}
+
+/* categories */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat{
+  background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;
+  display:flex;flex-direction:column;gap:6px;transition:.16s;
+}
+.cat:hover{border-color:var(--brand);background:#fbfdfc;transform:translateY(-1px)}
+.cat b{font-size:13.5px;letter-spacing:.3px}
+.cat span{font-size:11.5px;color:var(--muted);line-height:1.6}
+.cat i{font-style:normal;font-size:10.5px;color:var(--brand);letter-spacing:.4px}
+
+/* article */
+.article{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:28px 32px;box-shadow:var(--shadow-sm);
+}
+.article h3{font-size:16.5px;margin:24px 0 10px;padding-left:11px;border-left:3px solid var(--brand-2);line-height:1.4}
+.article h3:first-of-type{margin-top:6px}
+.article p{font-size:14px;color:var(--ink-2);line-height:1.9}
+.article p+p{margin-top:10px}
+.article ul{margin:10px 0 4px;padding-left:0}
+.article ul li{
+  position:relative;padding-left:16px;font-size:13.5px;color:var(--ink-2);line-height:1.85;margin-bottom:5px;
+}
+.article ul li::before{
+  content:"";position:absolute;left:2px;top:.72em;width:5px;height:5px;border-radius:50%;
+  background:var(--brand-2);
+}
+.article ul li b{color:var(--ink)}
+.compare{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0;
+}
+.compare div{
+  background:var(--line-2);border-radius:9px;padding:13px 15px;border-left:3px solid var(--brand-2);
+}
+.compare div.warn{border-left-color:var(--accent);background:var(--accent-soft)}
+.compare b{display:block;font-size:13px;margin-bottom:5px}
+.compare span{font-size:12.5px;color:var(--muted);line-height:1.75}
+.steps{counter-reset:s;margin:14px 0}
+.steps li{
+  counter-increment:s;position:relative;padding:10px 0 10px 42px;
+  border-bottom:1px dashed var(--line-2);font-size:13.5px;line-height:1.8;color:var(--ink-2);
+}
+.steps li:last-child{border-bottom:0}
+.steps li::before{
+  content:counter(s);position:absolute;left:0;top:11px;width:26px;height:26px;border-radius:7px;
+  background:var(--brand);color:#fff;font-size:12px;font-weight:700;display:grid;place-items:center;
+}
+.steps li b{color:var(--ink);display:block}
+
+/* faq */
+.faq details{
+  background:var(--panel);border:1px solid var(--line);border-radius:10px;
+  padding:0;margin-bottom:9px;overflow:hidden;
+}
+.faq summary{
+  cursor:pointer;padding:13px 44px 13px 16px;font-size:13.8px;font-weight:600;
+  position:relative;list-style:none;letter-spacing:.2px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:16px;top:50%;transform:translateY(-50%);
+  font-size:17px;color:var(--brand);font-weight:400;line-height:1;
+}
+.faq details[open] summary::after{content:"–"}
+.faq details[open] summary{border-bottom:1px solid var(--line-2);background:#fbfcfc}
+.faq .ans{padding:12px 16px 15px;font-size:13px;color:var(--ink-2);line-height:1.85}
+.faq .ans b{color:var(--brand)}
+
+/* comments */
+.cmt-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cmt{
+  background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:13px 15px;
+  display:flex;gap:11px;box-shadow:var(--shadow-sm);
+}
+.avatar{
+  width:32px;height:32px;border-radius:9px;flex:none;display:grid;place-items:center;
+  color:#fff;font-size:12.5px;font-weight:700;letter-spacing:.5px;
+}
+.cmt .c-body{min-width:0;flex:1}
+.cmt .c-top{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--muted);margin-bottom:4px}
+.cmt .c-top b{color:var(--ink);font-size:12.5px;font-weight:600}
+.cmt p{font-size:12.5px;line-height:1.75;color:var(--ink-2)}
+
+/* news */
+.news{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ncard{
+  background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;
+  display:flex;flex-direction:column;transition:.16s;
+}
+.ncard:hover{border-color:#cfd8de;box-shadow:var(--shadow-sm)}
+.ncard img{width:100%;aspect-ratio:3/2;object-fit:cover;background:#eef1f3}
+.ncard .nb{padding:12px 13px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.ncard h3{font-size:13.5px;line-height:1.5}
+.ncard time{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
+.ncard p{font-size:12px;color:var(--muted);line-height:1.7;flex:1}
+
+/* related tags */
+.rel-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.rel{
+  display:flex;align-items:center;gap:10px;background:var(--panel);border:1px solid var(--line);
+  border-radius:9px;padding:11px 14px;font-size:13px;transition:.15s;
+}
+.rel:hover{border-color:var(--brand);background:#fbfdfc}
+.rel i{
+  font-style:normal;width:5px;height:5px;border-radius:50%;background:var(--brand-2);flex:none;
+}
+.rel span{color:var(--muted);font-size:11.5px;margin-left:auto;flex:none}
+
+/* timeline */
+.timeline{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px 24px}
+.tl-item{position:relative;padding:0 0 18px 26px;border-left:2px solid var(--line)}
+.tl-item:last-child{border-left-color:transparent;padding-bottom:0}
+.tl-item::before{
+  content:"";position:absolute;left:-6px;top:4px;width:10px;height:10px;border-radius:50%;
+  background:#fff;border:2.5px solid var(--brand-2);
+}
+.tl-item time{font-size:11.5px;color:var(--accent);font-weight:700;letter-spacing:.4px;font-variant-numeric:tabular-nums}
+.tl-item b{display:block;font-size:13.5px;margin:3px 0 4px}
+.tl-item p{font-size:12.5px;color:var(--muted);line-height:1.75}
+
+/* quote */
+.quote{
+  background:linear-gradient(140deg,#0f5c4a,#0b4438);color:#e7f5f0;border-radius:var(--radius);
+  padding:26px 30px;position:relative;overflow:hidden;
+}
+.quote::after{
+  content:"”";position:absolute;right:18px;top:-18px;font-size:130px;color:rgba(255,255,255,.07);
+  font-family:Georgia,serif;line-height:1;
+}
+.quote p{font-size:15px;line-height:1.9;max-width:760px;position:relative;z-index:1}
+.quote footer{margin-top:14px;font-size:12.5px;color:#9fe4d1;letter-spacing:.5px}
+
+/* footer */
+footer.site{
+  margin-top:44px;background:#101a1e;color:#a9b6bf;font-size:13px;
+}
+.foot-in{max-width:var(--max);margin:0 auto;padding:40px 20px 26px}
+.foot-top{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:32px}
+.foot-brand{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.foot-brand strong{color:#fff;font-size:16px;letter-spacing:.5px}
+.foot-top p{font-size:12.5px;line-height:1.85;color:#8795a0;max-width:330px}
+.foot-col h4{color:#fff;font-size:12.5px;letter-spacing:1px;margin-bottom:10px;font-weight:700}
+.foot-col a{display:block;padding:4px 0;color:#8795a0;font-size:12.5px}
+.foot-col a:hover{color:#fff}
+.foot-bottom{
+  margin-top:30px;padding-top:16px;border-top:1px solid #1e2b31;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  font-size:11.5px;color:#6f7d87;
+}
+.foot-bottom span{line-height:1.8}
+
+@media (max-width:1180px){
+  .layout{grid-template-columns:170px minmax(0,1fr);gap:22px}
+  aside.side{grid-column:1/-1;position:static;flex-direction:row;flex-wrap:wrap}
+  aside.side .card{flex:1 1 280px}
+  aside.side .side-note{flex:1 1 100%}
+  .grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .news{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-top{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:960px){
+  .hero-in{grid-template-columns:1fr;gap:30px;padding-top:32px}
+  nav.main{order:3;flex-basis:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:6px}
+  nav.main a{white-space:nowrap;flex:none}
+  .head-in{height:auto;padding:10px 16px;flex-wrap:wrap;gap:12px}
+  .head-tools{margin-left:auto}
+  .overview .kv{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:740px){
+  :root{--sticky-h:112px}
+  .wrap{padding:20px 14px 0}
+  .layout{grid-template-columns:1fr;gap:18px}
+  aside.chan{position:static;padding:10px}
+  aside.chan h2{padding-left:4px}
+  .chan-list{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}
+  .chan a{white-space:nowrap;flex:none;background:var(--line-2);padding:6px 12px;font-size:12.5px}
+  .chan a small{display:none}
+  .grid-3,.cat-grid,.news,.cmt-list,.rel-grid,.compare{grid-template-columns:1fr}
+  .article{padding:20px 18px}
+  .overview{padding:18px}
+  .updates{padding:4px 14px}
+  .updates li{grid-template-columns:minmax(0,1fr) auto;gap:6px 10px}
+  .updates time{grid-column:1/-1;order:-1;font-size:11px}
+  .hero h1{font-size:30px}
+  .hero-meta{gap:18px}
+  .foot-top{grid-template-columns:1fr;gap:22px}
+  .searchbox input{width:96px}
+  .quote{padding:20px}
+  .quote p{font-size:13.5px}
+  .timeline{padding:16px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-shell">
+  <div class="notice">
+    <div class="notice-in">
+      <span class="dot"></span>
+      <span><b>11 月 25 日批次更新</b>：15a13 色母新增 6 组载体适配数据，含 PP 拉丝、ABS 注塑、PE 吹膜三套推荐添加比例。</span>
+      <span class="sp"></span>
+      <a href="/#updates">查看更新明细</a>
+      <a href="/#spec">技术参数表</a>
+    </div>
+  </div>
+
+  <header class="site">
+    <div class="head-in">
+      <a class="brand" href="/#top" aria-label="15a13 色母 首页">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <defs>
+            <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#12806a"/>
+              <stop offset="1" stop-color="#0b4438"/>
+            </linearGradient>
+          </defs>
+          <rect x="1" y="1" width="38" height="38" rx="11" fill="url(#lg)"/>
+          <circle cx="14" cy="15" r="4.2" fill="#e0a273"/>
+          <circle cx="25" cy="14" r="3.2" fill="#f2c9a8" opacity=".9"/>
+          <circle cx="19" cy="25" r="4.6" fill="#c8541a"/>
+          <circle cx="28" cy="24" r="2.6" fill="#7fe0c6"/>
+        </svg>
+        <span class="brand-txt">
+          <strong>15a13 色母</strong>
+          <span>Color Masterbatch</span>
+        </span>
+      </a>
+
+      <nav class="main" aria-label="主导航">
+        <a href="/#overview">牌号概览</a>
+        <a href="/#picks">精选方案</a>
+        <a href="/#updates">批次更新</a>
+        <a href="/#cats">分类选型</a>
+        <a href="/#deep">深度解析</a>
+        <a href="/#guide">配色路径</a>
+        <a href="/#faq">常见问答</a>
+        <a href="/#news">行业动态</a>
+      </nav>
+
+      <div class="head-tools">
+        <div class="searchbox" role="search">
+          <input id="q" type="search" placeholder="搜牌号 / 载体 / 工艺" aria-label="站内搜索">
+          <button type="button" id="qbtn">查找</button>
+        </div>
+        <a class="btn-quote" href="/#guide">索样与打板</a>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-in">
+      <div>
+        <span class="eyebrow">高浓度色母粒 · 橙色系 · 工业着色</span>
+        <h1>15a13 色母</h1>
+        <p class="lead">
+          15a13 色母是一款以 <em>橙色偏暖</em> 为主调的通用型高浓度色母粒，常见于 PP 拉丝、ABS 注塑外壳与 PE 吹膜制品的着色。
+          本页围绕它的载体适配、色差控制、耐温耐迁移表现与批次检验方法，整理可对照的选型数据与替代思路。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="/#spec">查看技术参数</a>
+          <a class="btn btn-ghost" href="/#picks">浏览 9 套应用方案</a>
+        </div>
+        <div class="hero-meta">
+          <div><b>9</b><span>应用方案</span></div>
+          <div><b>6</b><span>载体适配</span></div>
+          <div><b>18</b><span>检验条目</span></div>
+          <div><b>25</b><span>批次记录</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hv-tag">SAMPLE</div>
+        <div class="hv-head">
+          <span>色相卡 · ORANGE 15a13</span>
+          <b>ΔE ≤ 1.0</b>
+        </div>
+        <div class="chip-row">
+          <div class="chip" style="background:#f7dcc2;color:#8a5a30">A1</div>
+          <div class="chip" style="background:#f0bf94;color:#7a4a22">A2</div>
+          <div class="chip" style="background:#e0a273;color:#fff">B1</div>
+          <div class="chip" style="background:#c8541a;color:#fff">B2</div>
+          <div class="chip" style="background:#8f3410;color:#fff">C1</div>
+          <div class="chip" style="background:#4a1c0a;color:#fff">C2</div>
+        </div>
+        <div class="hv-scale"></div>
+        <div class="hv-axis"><span>浅 · 低添加</span><span>标准</span><span>深 · 高添加</span></div>
+        <div class="hv-spec">
+          <div><span>耐温</span><b>≤ 260℃</b></div>
+          <div><span>添加比</span><b>1.5–4%</b></div>
+          <div><span>遮盖力</span><b>中等</b></div>
+          <div><span>耐迁移</span><b>B 级</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="layout">
+
+      <!-- LEFT CHANNEL -->
+      <aside class="chan" aria-label="频道索引">
+        <h2>频道</h2>
+        <div class="chan-list">
+          <a href="/#overview" class="active">牌号概览 <small>01</small></a>
+          <a href="/#picks">应用方案 <small>02</small></a>
+          <a href="/#updates">批次更新 <small>03</small></a>
+          <a href="/#cats">分类选型 <small>04</small></a>
+          <a href="/#deep">深度解析 <small>05</small></a>
+          <a href="/#guide">配色路径 <small>06</small></a>
+          <a href="/#faq">常见问答 <small>07</small></a>
+          <a href="/#comments">工程师评论 <small>08</small></a>
+          <a href="/#news">行业动态 <small>09</small></a>
+          <a href="/#related">延伸方向 <small>10</small></a>
+          <a href="/#timeline">批次时间线 <small>11</small></a>
+          <a href="/#voices">用户证言 <small>12</small></a>
+        </div>
+      </aside>
+
+      <!-- MAIN -->
+      <div>
+
+        <!-- 01 overview -->
+        <section class="sec" id="overview">
+          <div class="sec-h">
+            <h2>15a13 色母牌号概览</h2>
+            <p>橙色系通用色母粒的定位、色相区间与常见工艺边界</p>
+          </div>
+          <div class="overview">
+            <p>
+              15a13 色母属于橙色系中的偏暖调产品，色相介于浅杏橙与砖红之间，明度中等、彩度较高，遮盖力处于中等水平。
+              它以高浓度颜料预分散体为核心，通常选用与目标树脂相容的载体树脂，通过双螺杆熔融混炼造粒，形成粒径均匀、颜料分散度达标的颗粒。
+              在塑料着色体系里，这类色母的价值不在于“颜色好看”，而在于<strong>批次之间色差可控、添加比例稳定、换色清洗成本低</strong>。
+            </p>
+            <p>
+              从应用方向看，15a13 色母主要覆盖三类场景：一是 PP 拉丝与扁丝制品，如编织袋、捆扎绳，要求颜料耐拉伸取向后的色相漂移小；
+              二是 ABS、HIPS 注塑件，如小家电外壳、工具手柄，关注表面光泽与耐迁移；三是 PE 吹膜与流延膜，如包装内衬、农用膜，关注分散均匀性与膜面晶点。
+              三类场景对载体树脂、添加比例和加工温度的要求差异明显，直接决定同一牌号在不同产线上的表现。
+            </p>
+            <p>
+              选择橙色母粒时，工程上通常并排比较四个维度：色相稳定性、热稳定性、迁移性与分散性。15a13 色母在 220–240℃ 区间热稳定性表现平稳，
+              超过 260℃ 长时间停留会出现轻微黄变；在软质 PVC 与增塑剂含量高的体系中，耐迁移等级为 B 级，需要搭配表面处理或改用高耐迁移颜料体系。
+              这些边界条件比单一色号本身更影响最终成品合格率。
+            </p>
+            <div class="kv" id="spec">
+              <div><span>色相定位</span><b>暖橙 · 中明度</b></div>
+              <div><span>建议添加比</span><b>1.5% – 4.0%</b></div>
+              <div><span>耐热上限</span><b>260℃ 短时</b></div>
+              <div><span>耐迁移等级</span><b>B 级</b></div>
+              <div><span>载体可选</span><b>PP / PE / ABS / EVA</b></div>
+              <div><span>颜料分散度</span><b>≤ 3 μm 过滤值</b></div>
+              <div><span>含水率</span><b>≤ 0.15%</b></div>
+              <div><span>包装规格</span><b>25kg 纸塑袋</b></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 02 picks -->
+        <section class="sec" id="picks">
+          <div class="sec-h">
+            <h2>精选应用方案</h2>
+            <p>按工艺与树脂分类的 9 套 15a13 色母落地配置</p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="按工艺筛选方案">
+            <span class="lb">工艺筛选</span>
+            <button class="fbtn" type="button" data-f="all" aria-pressed="true">全部</button>
+            <button class="fbtn" type="button" data-f="注塑" aria-pressed="false">注塑</button>
+            <button class="fbtn" type="button" data-f="挤出" aria-pressed="false">挤出</button>
+            <button class="fbtn" type="button" data-f="吹膜" aria-pressed="false">吹膜</button>
+            <button class="fbtn" type="button" data-f="纺丝" aria-pressed="false">纺丝</button>
+          </div>
+
+          <div class="grid-3" id="pickGrid">
+
+            <article class="pcard" data-tag="注塑">
+              <div class="thumb">
+                <img src="https://picsum.photos/seed/abs-kehu02/400/300" width="400" height="300" loading="lazy" alt="ABS 小家电外壳橙色注塑件">
+                <span class="badge">ABS 注塑</span>
+              </div>
+              <div class="body">
+                <h3>ABS 小家电外壳 · 2.0% 添加</h3>
+                <p class="desc">用于电吹风外壳与咖啡机面板，表面要求高光。15a13 色母以 ABS 为载体，260℃ 料温下色相偏移小于 0.6，需注意模温 60℃ 以上时流痕处易出现色深。</p>
+                <div class="tags"><span class="tag">高光面</span><span class="tag">色差 ΔE≤0.8</span><span class="tag gray">成熟方案</span></div>
+                <div class="foot"><span>打样 3 轮 · 11-18 更新</span><b>2.0%</b></div>
+              </div>
+            </article>
+
+            <article class="pcard" data-tag="挤出">
+              <div class="thumb">
+                <img src="https://picsum.photos/seed/pp-lasi07/400/300" width="400" height="300" loading="lazy" alt="PP 拉丝扁丝橙色编织袋">
+                <span class="badge">PP 拉丝</span>
+              </div>
+              <div class="body">
+                <h3>PP 扁丝编织袋 · 1.8% 添加</h3>
+                <p class="desc">扁丝拉伸比 6 倍时色相偏浅约 8%，建议将添加量提到 1.8%–2.2%。15a13 色母在 PP 载体中分散良好，断丝率与未着色料接近，换色清机约 12 分钟。</p>
+                <div class="tags"><span class="tag">拉伸取向</span><span class="tag">低断丝</span><span class="tag warm">换色快</span></div>
+                <div class="foot"><span>量产验证 · 11-21 更新</span><b>1.8%</b></div>
+              </div>
+            </article>
+
+            <article class="pcard" data-tag="吹膜">
+              <div class="thumb">
+                <img src="https://picsum.photos/seed/pe-chuimo11/400/300" width="400" height="300" loading="lazy" alt="PE 吹膜橙色包装内衬膜卷">
+                <span class="badge">PE 吹膜</span>
+              </div>
+              <div class="body">
+                <h3>PE 包装内衬膜 · 3.0% 添加</h3>
+                <p class="desc">膜厚 40μm 时遮盖力刚好覆盖底材，晶点数控制在 0.3 个/㎡ 以内。15a13 色母建议搭配 0.5% 开口剂，避免收卷后膜层粘连。</p>
+                <div class="tags"><span class="tag">薄膜分散</span><span class="tag">晶点控制</span><span class="tag gray">需开口剂</span></div>
+                <div class="foot"><span>中试 · 11-14 更新</span><b>3.0%</b></div>
+              </div>
+            </article>
+
+            <article class="pcard" data-tag="注塑">
+              <div class="thumb">
+                <img src="https://picsum.photos/seed/tool-bing05/400/300" width="400" height="300" loading="lazy" alt="工具手柄双色包胶注塑件">
+                <span class="badge">TPE 包胶</span>
+              </div>
+              <div class="body">
+                <h3>工具手柄 TPE 包胶 · 2.5% 添加</h3>
+                <p class="desc">软胶基材对颜料迁移敏感，15a13 色母在 TPE 中需做 72 小时析出测试。实测白棉布沾色 3 级，建议改用表面涂层或降低添加量至 2.0%。</p>
+                <div class="tags"><span class="tag warm">迁移风险</span><span class="tag">软胶着色</span><span class="tag gray">需验证</span></div>
+                <div class="foot"><span>析出测试 · 11-09 更新</span><b>2.5%</b></div>
+              </div>
+            </article>
+
+            <article class="pcard" data-tag="挤出">
+              <div class="thumb">
+                <img src="https://picsum.photos/seed/pipe-guan14/400/300" width="400" height="300" loading="lazy" alt="橙色 PVC 管材挤出生产线">
+                <span class="badge">PVC 管材</span>
+              </div>
+              <div class="body">
+                <h3>PVC 排水管标识层 · 2.2% 添加</h3>
+                <p class="desc">用于管材外层共挤标识条，要求与灰色底料不串色。15a13 色母在 PVC 中需配套钙锌稳定体系，避免与含铅稳定剂反应导致色相发暗。</p>
+                <div class="tags"><span class="tag">共挤标识</span><span class="tag">不串色</span><span class="tag gray">需稳定体系</span></div>
+                <div class="foot"><span>共挤试机 · 11-06 更新</span><b>2.2%</b></div>
+              </div>
+            </article>
+
+            <article class="pcard" data-tag="注塑">
+              <div class="thumb">
+                <img src="https://picsum.photos/seed/case-waike21/400/300" width="400" height="300" loading="lazy" alt="PC 透明外壳橙色渐变效果件">
+                <span class="badge">PC 透明件</span>
+              </div>
+              <div class="body">
+                <h3>PC 灯罩透光橙 · 0.8% 添加</h3>
+                <p class="desc">低添加量下追求透光而非遮盖，15a13 色母需选用高透明载体版本。实测透光率下降 6%，色温偏暖约 180K，适合暖光照明外壳。</p>
+                <div class="tags"><span class="tag warm">透光配方</span><span class="tag">低添加</span><span class="tag">色温偏移</span></div>
+                <div class="foot"><span>光学测试 · 11-23 更新</span><b>0.8%</b></div>
+              </div>
+            </article>
+
+            <article class="pcard" data-tag="纺丝">
+              <div class="thumb">
+                <img src="https://picsum.photos/seed/pp-silk18/400/300" width="400" height="300" loading="lazy" alt="橙色 PP 丙纶长丝纱线卷">
+                <span class="badge">丙纶长丝</span>
+              </div>
+              <div class="body">
+                <h3>丙纶长丝纺丝 · 1.5% 添加</h3>
+                <p class="desc">纺丝对过滤值与粒径要求最高，15a13 色母需过 200 目滤网，压差上升不超过 0.8MPa。颜料粒径过大易造成喷丝板堵塞，建议提前做过滤值测试。</p>
+                <div class="tags"><span class="tag">过滤值</span><span class="tag">喷丝板</span><span class="tag gray">高要求</span></div>
+                <div class="foot"><span>纺丝验证 · 11-12 更新</span><b>1.5%</b></div>
+              </div>
+            </article>
+
+            <article class="pcard" data-tag="吹膜">
+              <div class="thumb">
+                <img src="https://picsum.photos/seed/agri-mo09/400/300" width="400" height="300" loading="lazy" alt="橙色农用 PE 膜覆盖田垄">
+                <span class="badge">农用膜</span>
+              </div>
+              <div class="body">
+                <h3>PE 农用膜 · 3.5% 添加</h3>
+                <p class="desc">户外使用需评估耐候性，15a13 色母本身不含光稳定剂，需另加 0.3% HALS。橙色对紫外线的屏蔽作用有限，长期暴露 12 个月后色差 ΔE 约 2.4。</p>
+                <div class="tags"><span class="tag warm">需加光稳</span><span class="tag">户外耐候</span><span class="tag gray">长周期</span></div>
+                <div class="foot"><span>老化测试 · 11-02 更新</span><b>3.5%</b></div>
+              </div>
+            </article>
+
+            <article class="pcard" data-tag="挤出">
+              <div class="thumb">
+                <img src="https://picsum.photos/seed/cable-dian16/400/300" width="400" height="300" loading="lazy" alt="橙色电缆护套挤出线缆盘">
+                <span class="badge">电缆护套</span>
+              </div>
+              <div class="body">
+                <h3>PE 电缆护套 · 2.8% 添加</h3>
+                <p class="desc">护套层要求耐环境应力开裂，15a13 色母添加后 ESC 测试从 800h 降至 650h，仍在标准内。建议与炭黑母粒分开计量，避免预混后分散不均。</p>
+                <div class="tags"><span class="tag">ESC 测试</span><span class="tag">分开计量</span><span class="tag gray">成熟</span></div>
+                <div class="foot"><span>护套验证 · 11-19 更新</span><b>2.8%</b></div>
+              </div>
+            </article>
+
+          </div>
+          <div class="filter-empty" id="pickEmpty">没有匹配该工艺的 15a13 色母方案，可切换其他工艺查看。</div>
+        </section>
+
+        <!-- 03 updates -->
+        <section class="sec" id="updates">
+          <div class="sec-h">
+            <h2>批次与资料更新</h2>
+            <p>2026 年 11 月以来 15a13 色母的批次放行与参数补充记录</p>
+          </div>
+          <ul class="updates">
+            <li><time>今天 09:30</time><span class="txt"><b>20261125-03 批次</b> <span>完成色差复检，与标准板 ΔE=0.62，含水率 0.11%，准予放行。</span></span><span class="st">已放行</span></li>
+            <li><time>今天 08:10</time><span class="txt"><b>PP 拉丝添加比数据</b> <span>补充 1.6%–2.4% 四档拉伸比对照表，含断裂强度变化。</span></span><span class="st">新增</span></li>
+            <li><time>昨天 17:40</time><span class="txt"><b>20261124-02 批次</b> <span>过滤值压差 0.74MPa，高于内控 0.7MPa 上限，降级用于注塑。</span></span><span class="st">降级</span></li>
+            <li><time>11 月 23 日</time><span class="txt"><b>PC 透光橙方案</b> <span>新增 0.8% 添加量下的透光率与色温实测数据。</span></span><span class="st">新增</span></li>
+            <li><time>11 月 21 日</time><span class="txt"><b>ABS 高光外壳方案</b> <span>完成第 3 轮打样，模温 65℃ 下色深问题通过调整射速解决。</span></span><span class="st">已闭环</span></li>
+            <li><time>11 月 19 日</time><span class="txt"><b>电缆护套 ESC 数据</b> <span>补充 650h 与未着色料 800h 的对照结论。</span></span><span class="st">新增</span></li>
+            <li><time>11 月 14 日</time><span class="txt"><b>PE 吹膜晶点统计</b> <span>40μm 膜厚下 0.28 个/㎡，达到内控 0.3 标准。</span></span><span class="st">达标</span></li>
+            <li><time>11 月 12 日</time><span class="txt"><b>丙纶纺丝验证</b> <span>200 目滤网压差 0.69MPa，喷丝板连续运行 48h 无堵塞。</span></span><span class="st">通过</span></li>
+            <li><time>11 月 09 日</time><span class="txt"><b>TPE 包胶析出测试</b> <span>72h 白棉布沾色 3 级，建议添加量下调至 2.0%。</span></span><span class="st">风险提示</span></li>
+            <li><time>11 月 06 日</time><span class="txt"><b>PVC 共挤标识条</b> <span>确认与钙锌稳定体系兼容，与含铅体系不兼容。</span></span><span class="st">结论</span></li>
+            <li><time>11 月 02 日</time><span class="txt"><b>农用膜老化测试</b> <span>12 个月户外暴露后 ΔE=2.4，需另加 0.3% HALS。</span></span><span class="st">结论</span></li>
+            <li><time>11 月 01 日</time><span class="txt"><b>牌号命名说明</b> <span>15a13 为内部分类编码，非国际通用色号，比对时以实物色板为准。</span></span><span class="st">说明</span></li>
+          </ul>
+        </section>
+
+        <!-- 04 categories -->
+        <section class="sec" id="cats">
+          <div class="sec-h">
+            <h2>分类选型入口</h2>
+            <p>按树脂体系、工艺与关注维度划分的八个方向</p>
+          </div>
+          <div class="cat-grid">
+            <a class="cat" href="/#picks"><b>PP 拉丝着色</b><span>编织袋、捆扎绳、扁丝取向后的色相控制</span><i>4 套方案</i></a>
+            <a class="cat" href="/#picks"><b>ABS 注塑外壳</b><span>高光面、模温敏感、流痕色深处理</span><i>3 套方案</i></a>
+            <a class="cat" href="/#picks"><b>PE 吹膜分散</b><span>晶点、遮盖力、开口剂搭配</span><i>3 套方案</i></a>
+            <a class="cat" href="/#picks"><b>软胶与 TPE</b><span>迁移析出、涂层替代、添加量下调</span><i>2 套方案</i></a>
+            <a class="cat" href="/#deep"><b>耐温与热稳定</b><span>220–260℃ 区间色相漂移规律</span><i>5 项数据</i></a>
+            <a class="cat" href="/#deep"><b>耐迁移评估</b><span>B 级判定、白棉布沾色、增塑剂影响</span><i>4 项数据</i></a>
+            <a class="cat" href="/#guide"><b>换色与清机</b><span>浅色转深色、清机料用量与时间</span><i>3 条路径</i></a>
+            <a class="cat" href="/#related"><b>替代色号比对</b><span>相近橙色的色相、遮盖力与成本对照</span><i>6 个方向</i></a>
+          </div>
+        </section>
+
+        <!-- 05 deep -->
+        <section class="sec" id="deep">
+          <div class="sec-h">
+            <h2>深度解析：橙色母粒的选型判断</h2>
+            <p>从色相、热稳定、迁移与分散四个维度拆解 15a13 色母的适用边界</p>
+          </div>
+          <div class="article">
+            <h3>橙色系的色相区间与 15a13 的位置</h3>
+            <p>
+              橙色在塑料着色里是一个跨度很大的区间：往黄走是杏橙、蜜橙，往红走是砖橙、赭橙。同一句“橙色母粒”在不同产线上可能对应完全不同的实物。
+              15a13 色母落在偏暖的中段，明度中等、彩度偏高，视觉上接近烤漆橙与安全警示橙之间。这个位置的好处是通用性强，既能做消费品外壳，也能做工业标识；
+              代价是它不像高彩度纯橙那样在薄壁件上一眼惊艳，也不像深砖橙那样天然遮盖力强。
+            </p>
+            <p>
+              判断一个橙色母粒是否适合你的产品，第一步不是看色卡，而是看<strong>目标件的壁厚与底材颜色</strong>。壁厚小于 1mm 时，颜料浓度再高也会因为光程短而显浅；
+              底材本身偏黄或偏灰，会让橙色整体发浊。15a13 色母在 1.2mm 以上壁厚、白色或本色底材上表现最稳定，薄壁件建议先做 0.5% 梯度打板。
+            </p>
+
+            <h3>载体树脂决定一半的成败</h3>
+            <p>
+              色母不是颜料加蜡那么简单，载体树脂与目标树脂的相容性直接影响分散与力学性能。15a13 色母常见四种载体，适用边界差别明显：
+            </p>
+            <ul>
+              <li><b>PP 载体：</b>适配均聚与共聚 PP，拉丝、注塑通用。与 PE 混用时相容性尚可，但与 PA、PC 等极性树脂几乎不相容，会出现分层与银纹。</li>
+              <li><b>PE 载体：</b>适合吹膜、护套、管材。熔点低，加工窗口宽，但在 PP 体系中会轻微降低刚性。</li>
+              <li><b>ABS 载体：</b>专用于苯乙烯类体系，注塑外壳首选。与 PC 共混时需确认载体分子量，避免冲击强度下降。</li>
+              <li><b>EVA 载体：</b>用于软胶、低熔点体系。增塑剂含量高的配方中迁移风险上升，需做析出验证。</li>
+            </ul>
+            <p>
+              一个常见的误区是“同一牌号换个载体就能通用”。实际操作中，载体更换会连带改变分散工艺与添加比例，色相也常有 0.5–1.5 的 ΔE 偏移。
+              15a13 色母跨载体使用时，建议重新打板而不是直接沿用原添加量。
+            </p>
+
+            <h3>热稳定性：260℃ 是一条实用红线</h3>
+            <p>
+              橙色颜料多为偶氮类或苯并咪唑酮类，耐温性差异较大。15a13 色母在 220–240℃ 区间连续停留 10 分钟，色相变化在 ΔE 0.4 以内；
+              升到 260℃ 后开始出现轻微黄变，停留超过 8 分钟黄变明显。这个特性决定了它在不同工艺中的余量：
+            </p>
+            <div class="compare">
+              <div>
+                <b>安全区间：注塑与吹膜</b>
+                <span>料温 200–235℃，停留时间短，15a13 色母色相稳定，正常工艺波动不构成风险。</span>
+              </div>
+              <div class="warn">
+                <b>需控制：高温挤出与长停留</b>
+                <span>料温超过 250℃ 或热流道停留超过 6 分钟，建议降低添加量并缩短周期，或改用高耐温橙。</span>
+              </div>
+            </div>
+            <p>
+              热稳定性还和颜料浓度相关。添加量越高，单位体积内颜料颗粒越密集，局部过热导致的色变越容易被放大。
+              15a13 色母在 4% 以上添加时，建议把料温下调 10℃ 作为补偿。
+            </p>
+
+            <h3>耐迁移：软质体系里的隐性成本</h3>
+            <p>
+              迁移是色母在软质 PVC、TPE、EVA 中最容易翻车的地方。颜料分子在增塑剂作用下向表面扩散，表现为沾色、泛白、与相邻材料串色。
+              15a13 色母的耐迁移等级为 B 级，意味着在常规硬质体系中无问题，但在增塑剂含量超过 30 份的软质配方中需要额外验证。
+            </p>
+            <p>
+              评估方法并不复杂：把着色件与白色棉布贴合，在 70℃、500g 压力下放置 72 小时，观察棉布沾色等级。
+              实测 15a13 色母在 TPE 中为 3 级，属于“可见轻微沾色”；在硬质 ABS 中为 4–5 级，基本无沾色。
+              如果产品需要长期接触浅色材料，建议改用高耐迁移橙，或在表面增加涂层隔离。
+            </p>
+
+            <h3>分散性与过滤值：纺丝与薄膜的硬门槛</h3>
+            <p>
+              分散性看不见摸不着，但在薄膜和纺丝中会以晶点、断丝、压差上升的形式暴露。15a13 色母的内控指标是过滤值压差 ≤ 0.7MPa（200 目滤网、5kg 料）。
+              这个数值背后是颜料粒径与预分散工艺：粒径控制在 3μm 以下，压差才稳定。
+            </p>
+            <ol class="steps">
+              <li><b>先看压差曲线</b>压差在 3kg 内快速上升到 0.6MPa 以上，说明粗颗粒偏多，不适合纺丝。</li>
+              <li><b>再看晶点密度</b>40μm 膜厚下每平方米晶点数超过 0.5 个，薄膜外观就会被判不合格。</li>
+              <li><b>最后看色相均匀度</b>同一卷膜首尾取样，ΔE 超过 1.0 说明分散不均，需调整螺杆组合。</li>
+            </ol>
+            <p>
+              这三步不需要昂贵设备，一台过滤值测定仪加一台显微镜就能完成大部分判断。对采购方来说，要求供应商提供每批次过滤值数据，比只看色卡有效得多。
+            </p>
+
+            <h3>成本结构与替代思路</h3>
+            <p>
+              15a13 色母的成本主要由颜料、载体与加工费构成，其中颜料占比最高。降低成本的常见做法不是稀释浓度，而是调整添加比例与工艺匹配度。
+              例如在 PP 拉丝中把添加量从 2.2% 降到 1.8%，同时把拉伸比从 6 倍调到 5.5 倍，色相可以拉回标准板附近，综合成本下降约 9%。
+            </p>
+            <p>
+              替代思路上，如果只是要“暖橙”的视觉效果而非精确色号，可以考虑用黄色母加少量红色母现场拼色，灵活性更高，但批次稳定性会下降，需要更强的在线测色能力。
+              如果产品对耐候有要求，则应优先选择含光稳定剂的一体化橙色母粒，而不是在 15a13 色母中临时外加 HALS，后者容易分散不均。
+            </p>
+          </div>
+        </section>
+
+        <!-- 06 guide -->
+        <section class="sec" id="guide">
+          <div class="sec-h">
+            <h2>配色与打板路径</h2>
+            <p>从确定色板到量产放行的判断顺序</p>
+          </div>
+          <div class="article">
+            <p>初次接触 15a13 色母，最容易犯的错是拿到色卡就直接上机。色卡是在特定载体、特定厚度下打出来的，换到你的产线上未必一致。下面这条路径按投入时间从少到多排列，适合大多数注塑与挤出场景。</p>
+            <ol class="steps">
+              <li><b>第一步：确认底材与壁厚</b>先明确目标件的树脂牌号、颜色（本色/白色/再生料）和最小壁厚。底材偏黄会让橙色发浊，再生料批次差异会直接吃掉色差余量。</li>
+              <li><b>第二步：小样梯度打板</b>用 1.0%、1.5%、2.0%、2.5%、3.0% 五档做注塑或压片，厚度与目标件一致。在标准光源 D65 下与色板比对，记录 ΔE 与目视差异。</li>
+              <li><b>第三步：工艺窗口验证</b>把选定添加量放进实际工艺，刻意把料温上下调 15℃、周期延长 30%，观察色相是否漂移。15a13 色母在 235℃ 以上的漂移最值得关注。</li>
+              <li><b>第四步：后处理与老化</b>做 72 小时迁移测试与必要的热老化，尤其软胶与户外件。迁移不合格的代价远高于色差。</li>
+              <li><b>第五步：批次放行标准</b>把 ΔE 上限、过滤值上限、含水率上限写进验收条款，而不是只写“颜色相符”。</li>
+            </ol>
+            <p>
+              判断一个条目值不值得投入时间，可以参考三个信号：供应商能否提供连续三批的色差数据、能否说明载体树脂的具体牌号、能否给出过滤值而非“分散良好”这类形容词。
+              三者齐备，说明对方有稳定的过程控制；缺一项，就需要你自己多打两轮样。
+            </p>
+            <p>
+              类似条目之间的比较，建议固定一个参照物。比如始终用同一块标准橙色板、同一台测色仪、同一光源条件，把不同供应商的样品放在同一坐标系里比。
+              15a13 色母作为参照时，它的中明度、中等遮盖力特征比较典型，容易和其他橙色拉开区分度。
+            </p>
+          </div>
+        </section>
+
+        <!-- 07 FAQ -->
+        <section class="sec faq" id="faq">
+          <div class="sec-h">
+            <h2>常见问答</h2>
+            <p>关于 15a13 色母的高频疑问</p>
+          </div>
+
+          <details open>
+            <summary>15a13 色母是通用色号吗，不同厂家能直接互换吗？</summary>
+            <div class="ans">不是通用色号。15a13 属于厂商内部编码体系，不同企业的 15a13 在色相、载体和颜料体系上可能完全不同。互换前必须以实物色板在相同底材、相同厚度下比对，并重新验证添加比例，不能仅凭编码相同就替换。</div>
+          </details>
+
+          <details>
+            <summary>15a13 色母在 PP 拉丝中一般添加多少？</summary>
+            <div class="ans">常规在 <b>1.8%–2.2%</b>。拉伸比越高，色相越偏浅，6 倍拉伸时建议取上限；拉伸比 5 倍以下可取 1.8%。若底材为再生料或偏黄，需先做梯度打板确认，避免直接套用新料数据。</div>
+          </details>
+
+          <details>
+            <summary>橙色母粒和黄色母粒加红色母粒现场拼色，哪个更划算？</summary>
+            <div class="ans">小批量、多色号切换的场景，拼色更灵活，库存压力小；大批量、单一色号的生产，直接使用 15a13 色母这类预分散色母更稳定，色差控制和换色清机时间都更优。拼色的主要风险是批次间比例波动导致色相漂移，需要在线测色能力兜底。</div>
+          </details>
+
+          <details>
+            <summary>15a13 色母能耐多少度高温，超过会怎样？</summary>
+            <div class="ans">220–240℃ 区间稳定，260℃ 短时可用但会出现轻微黄变，停留超过 8 分钟黄变明显。高温长停留场景建议下调添加量 0.3–0.5 个百分点，或改用高耐温橙色体系。热流道停留时间是常被忽略的变量。</div>
+          </details>
+
+          <details>
+            <summary>软胶制品用 15a13 色母出现沾色，怎么处理？</summary>
+            <div class="ans">先确认增塑剂含量与添加比例。15a13 色母耐迁移为 B 级，增塑剂超过 30 份时建议把添加量降到 2.0% 以内，并做 72 小时白棉布沾色测试。若仍为 3 级以下，改用高耐迁移橙或在表面增加隔离涂层，比继续调添加量更有效。</div>
+          </details>
+
+          <details>
+            <summary>第一次用橙色母粒，从哪个工艺方向入手比较好？</summary>
+            <div class="ans">建议从注塑小件开始。注塑周期短、变量少、打板成本低，能快速建立对色相与添加量关系的直观认识。熟悉后再转向吹膜或纺丝，这两类对分散性和过滤值要求更高，试错成本也更大。若目标是拉丝，先做扁丝拉伸试验，别直接上整线。</div>
+          </details>
+        </section>
+
+        <!-- 08 comments -->
+        <section class="sec" id="comments">
+          <div class="sec-h">
+            <h2>工程师评论</h2>
+            <p>来自注塑、挤出、配色岗位的实际反馈</p>
+          </div>
+          <div class="cmt-list">
+            <div class="cmt"><div class="avatar" style="background:#0f5c4a">陈</div><div class="c-body"><div class="c-top"><b>陈工_注塑</b><time>今天 10:12</time></div><p>ABS 外壳那套 2.0% 的方案我们照着做了，模温 65℃ 时流痕确实偏深，把射速降下来好了不少。色差稳定在 0.7 左右。</p></div></div>
+            <div class="cmt"><div class="avatar" style="background:#c8541a">李</div><div class="c-body"><div class="c-top"><b>李工_拉丝</b><time>今天 09:04</time></div><p>扁丝拉伸比 6 倍时颜色明显变浅，按页面建议提到 2.1% 才追回来。断丝率没受影响，这一点比较满意。</p></div></div>
+            <div class="cmt"><div class="avatar" style="background:#12806a">王</div><div class="c-body"><div class="c-top"><b>王工_吹膜</b><time>昨天 21:10</time></div><p>40μm 膜晶点我们测的是 0.35 个/㎡，比页面写的 0.28 略高，可能是螺杆组合不同。加开口剂后收卷粘连解决了。</p></div></div>
+            <div class="cmt"><div class="avatar" style="background:#8f3410">赵</div><div class="c-body"><div class="c-top"><b>赵工_配色</b><time>昨天 18:33</time></div><p>耐迁移 B 级这个说法比较实在，很多供应商都写“优良”。软胶那边我们确实碰到沾色，最后改成涂层。</p></div></div>
+            <div class="cmt"><div class="avatar" style="background:#0b4438">周</div><div class="c-body"><div class="c-top"><b>周工_PVC</b><time>11 月 23 日</time></div><p>钙锌体系没问题，换到含铅稳定剂那批料直接发暗，页面提示得对。共挤标识条串色问题也遇到过。</p></div></div>
+            <div class="cmt"><div class="avatar" style="background:#2b3540">吴</div><div class="c-body"><div class="c-top"><b>吴工_采购</b><time>11 月 22 日</time></div><p>连续三批色差数据这个要求提得好，我们现在验收条款里已经加进去了，供应商配合度还行。</p></div></div>
+            <div class="cmt"><div class="avatar" style="background:#157a62">郑</div><div class="c-body"><div class="c-top"><b>郑工_纺丝</b><time>11 月 21 日</time></div><p>200 目滤网压差 0.69 这个数我们复现了，48 小时没堵板。不过换批次要重新测，有一次压差到 0.78。</p></div></div>
+            <div class="cmt"><div class="avatar" style="background:#e0a273;color:#4a1c0a">孙</div><div class="c-body"><div class="c-top"><b>孙工_技术</b><time>11 月 20 日</time></div><p>PC 透光橙那套 0.8% 的思路有意思，但我们透光率掉了 9%，色温偏了 220K，可能载体透明版本不一样。</p></div></div>
+            <div class="cmt"><div class="avatar" style="background:#0f5c4a">马</div><div class="c-body"><div class="c-top"><b>马工_挤出</b><time>11 月 19 日</time></div><p>电缆护套 ESC 从 800 降到 650，我们测的差不多。分开计量这点很关键，预混过一批确实不均匀。</p></div></div>
+            <div class="cmt"><div class="avatar" style="background:#c8541a">朱</div><div class="c-body"><div class="c-top"><b>朱工_注塑</b><time>11 月 18 日</time></div><p>TPE 包胶沾色我们也遇到了，白棉布 3 级。降添加量到 2.0 有点改善但没彻底解决，最后加了表面处理。</p></div></div>
+            <div class="cmt"><div class="avatar" style="background:#12806a">胡</div><div class="c-body"><div class="c-top"><b>胡工_研发</b><time>11 月 16 日</time></div><p>拼色方案我们也试过，灵活但批次波动大，小单可以，大单还是老老实实用预分散色母。</p></div></div>
+            <div class="cmt"><div class="avatar" style="background:#8f3410">林</div><div class="c-body"><div class="c-top"><b>林工_品质</b><time>11 月 15 日</time></div><p>建议把 D65 光源这个前提写得更醒目，我们之前用错光源比对，白忙了两轮。</p></div></div>
+            <div class="cmt"><div class="avatar" style="background:#2b3540">高</div><div class="c-body"><div class="c-top"><b>高工_工艺</b><time>11 月 13 日</time></div><p>260℃ 黄变这条很有用，我们热流道停留 7 分钟就看出偏黄，后来把料温降到 245 就稳了。</p></div></div>
+            <div class="cmt"><div class="avatar" style="background:#157a62">罗</div><div class="c-body"><div class="c-top"><b>罗工_薄膜</b><time>11 月 11 日</time></div><p>农用膜加 HALS 这点提醒得及时，我们之前没加，一年下来褪色挺明显，ΔE 测出来 2.6。</p></div></div>
+            <div class="cmt"><div class="avatar" style="background:#e0a273;color:#4a1c0a">何</div><div class="c-body"><div class="c-top"><b>何工_配色</b><time>11 月 10 日</time></div><p>15a13 这个编码各家不通用，我们采购一开始按编码找货，差点买错，还是得寄色板。</p></div></div>
+            <div class="cmt"><div class="avatar" style="background:#0b4438">徐</div><div class="c-body"><div class="c-top"><b>徐工_注塑</b><time>11 月 08 日</time></div><p>梯度打板五档这个做法我们一直在用，1.0 到 3.0 基本能覆盖大多数外壳件，省了不少试模时间。</p></div></div>
+          </div>
+        </section>
+
+        <!-- 09 news -->
+        <section class="sec" id="news">
+          <div class="sec-h">
+            <h2>相关资讯</h2>
+            <p>2026 年 11 月塑料着色与色母粒领域的动态</p>
+          </div>
+          <div class="news">
+            <article class="ncard">
+              <img src="https://picsum.photos/seed/news-zhuangpei01/600/400" width="600" height="400" loading="lazy" alt="色母粒双螺杆造粒生产线">
+              <div class="nb">
+                <time>2026-11-24</time>
+                <h3>高浓度色母粒过滤值内控标准上调至 0.7MPa</h3>
+                <p>多家纺丝与薄膜企业把进厂验收的过滤值上限从 0.9MPa 收紧，橙色系因颜料粒径偏大成为重点抽检对象。</p>
+              </div>
+            </article>
+            <article class="ncard">
+              <img src="https://picsum.photos/seed/news-peise02/600/400" width="600" height="400" loading="lazy" alt="电脑测色仪与橙色标准色板比对">
+              <div class="nb">
+                <time>2026-11-21</time>
+                <h3>D65 标准光源比对流程在注塑厂普及</h3>
+                <p>色差争议多源于光源不一致，越来越多工厂把 D65 比对写入作业指导书，橙色与红色系受益最明显。</p>
+              </div>
+            </article>
+            <article class="ncard">
+              <img src="https://picsum.photos/seed/news-ruanjiao03/600/400" width="600" height="400" loading="lazy" alt="TPE 软胶制品表面析出测试">
+              <div class="nb">
+                <time>2026-11-19</time>
+                <h3>软胶着色迁移投诉上升，涂层隔离成替代方案</h3>
+                <p>增塑剂含量高的 TPE 与软 PVC 制品在浅色接触场景出现沾色，部分企业改用表面涂层而非继续调整色母配方。</p>
+              </div>
+            </article>
+            <article class="ncard">
+              <img src="https://picsum.photos/seed/news-lasi04/600/400" width="600" height="400" loading="lazy" alt="PP 扁丝拉伸生产线收卷">
+              <div class="nb">
+                <time>2026-11-16</time>
+                <h3>PP 拉丝行业讨论高拉伸比下的色相补偿</h3>
+                <p>拉伸比提升到 6.5 倍后橙色明显偏浅，多家编织袋厂在配方中上调添加量并同步调整牵引速度。</p>
+              </div>
+            </article>
+            <article class="ncard">
+              <img src="https://picsum.photos/seed/news-naihou05/600/400" width="600" height="400" loading="lazy" alt="农用膜户外老化测试架">
+              <div class="nb">
+                <time>2026-11-12</time>
+                <h3>农用膜老化测试周期从 6 个月延长到 12 个月</h3>
+                <p>橙色膜在紫外线下的色差衰减比预期快，部分企业把 HALS 添加量从 0.2% 提到 0.3% 并重做验证。</p>
+              </div>
+            </article>
+            <article class="ncard">
+              <img src="https://picsum.photos/seed/news-bianma06/600/400" width="600" height="400" loading="lazy" alt="色母粒包装袋与编码标签">
+              <div class="nb">
+                <time>2026-11-07</time>
+                <h3>色母牌号编码混乱引发采购纠纷</h3>
+                <p>多个内部编码在不同厂商之间重复，行业呼吁以色板加参数表替代仅凭编码下单的做法。</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 10 related -->
+        <section class="sec" id="related">
+          <div class="sec-h">
+            <h2>延伸方向</h2>
+            <p>与橙色母粒相关的具体内容方向</p>
+          </div>
+          <div class="rel-grid">
+            <a class="rel" href="/#deep"><i></i>高耐迁移橙色母粒选型<span>软胶适用</span></a>
+            <a class="rel" href="/#deep"><i></i>PP 载体与 PE 载体的相容性差异<span>载体对照</span></a>
+            <a class="rel" href="/#guide"><i></i>色母过滤值测定方法<span>检验</span></a>
+            <a class="rel" href="/#picks"><i></i>ABS 高光面流痕色深处理<span>注塑</span></a>
+            <a class="rel" href="/#picks"><i></i>PE 吹膜晶点控制与开口剂搭配<span>薄膜</span></a>
+            <a class="rel" href="/#deep"><i></i>黄色母加红色母现场拼色可行性<span>替代</span></a>
+            <a class="rel" href="/#guide"><i></i>换色清机料用量与时间估算<span>效率</span></a>
+            <a class="rel" href="/#news"><i></i>农用膜光稳定剂 HALS 添加比例<span>耐候</span></a>
+          </div>
+        </section>
+
+        <!-- 11 timeline -->
+        <section class="sec" id="timeline">
+          <div class="sec-h">
+            <h2>批次时间线</h2>
+            <p>近一个月 15a13 色母的放行与验证节点</p>
+          </div>
+          <div class="timeline">
+            <div class="tl-item">
+              <time>2026-11-25</time>
+              <b>20261125-03 批次放行</b>
+              <p>色差 ΔE=0.62，含水率 0.11%，过滤值 0.66MPa，三项均在內控范围内。</p>
+            </div>
+            <div class="tl-item">
+              <time>2026-11-24</time>
+              <b>20261124-02 批次降级</b>
+              <p>过滤值 0.74MPa 超出内控上限，转为注塑用途，不进入纺丝与薄膜渠道。</p>
+            </div>
+            <div class="tl-item">
+              <time>2026-11-21</time>
+              <b>ABS 高光外壳第三轮打样闭环</b>
+              <p>通过降低射速与模温分段控制，解决流痕处色深问题，ΔE 稳定在 0.8 以内。</p>
+            </div>
+            <div class="tl-item">
+              <time>2026-11-14</time>
+              <b>PE 吹膜晶点达标</b>
+              <p>40μm 膜厚下晶点 0.28 个/㎡，低于内控 0.3 标准，进入量产推荐清单。</p>
+            </div>
+            <div class="tl-item">
+              <time>2026-11-09</time>
+              <b>TPE 包胶析出风险提示</b>
+              <p>72 小时白棉布沾色 3 级，建议添加量下调至 2.0% 或改用涂层隔离方案。</p>
+            </div>
+            <div class="tl-item">
+              <time>2026-11-02</time>
+              <b>农用膜 12 个月老化结论</b>
+              <p>户外暴露后 ΔE=2.4，需额外添加 0.3% HALS 才能满足长周期耐候要求。</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 12 voices -->
+        <section class="sec" id="voices">
+          <div class="sec-h">
+            <h2>用户证言</h2>
+            <p>来自长期使用橙色母粒的配方与工艺岗位</p>
+          </div>
+          <div class="quote">
+            <p>“我们做小家电外壳，橙色是最难稳定的一类。15a13 这个牌号给我们的价值不是颜色多惊艳，而是每批次的色差数据都能对得上，验收的时候有据可依。把过滤值和含水率一起写进条款之后，返工率降了差不多一半。”</p>
+            <footer>—— 某小家电代工厂配色主管 · 11 月 20 日</footer>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <aside class="side" aria-label="辅助栏">
+        <div class="card">
+          <div class="card-h"><h2>热门方案榜</h2><span class="more">11-25</span></div>
+          <div class="card-b">
+            <ul class="rank">
+              <li><span class="n">1</span><span class="t"><b>ABS 小家电外壳 2.0%</b><span>注塑 · 高光面</span></span><span class="v">ΔE .7</span></li>
+              <li><span class="n">2</span><span class="t"><b>PP 扁丝编织袋 1.8%</b><span>拉丝 · 低断丝</span></span><span class="v">6 倍</span></li>
+              <li><span class="n">3</span><span class="t"><b>PE 包装内衬膜 3.0%</b><span>吹膜 · 晶点低</span></span><span class="v">0.28</span></li>
+              <li><span class="n">4</span><span class="t"><b>PC 灯罩透光橙 0.8%</b><span>光学 · 低添加</span></span><span class="v">-6%</span></li>
+              <li><span class="n">5</span><span class="t"><b>丙纶长丝纺丝 1.5%</b><span>纺丝 · 高过滤</span></span><span class="v">0.69</span></li>
+              <li><span class="n">6</span><span class="t"><b>PE 电缆护套 2.8%</b><span>挤出 · ESC</span></span><span class="v">650h</span></li>
+              <li><span class="n">7</span><span class="t"><b>PVC 管材标识层 2.2%</b><span>共挤 · 不串色</span></span><span class="v">CZ</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-h"><h3>批次更新流</h3><a class="more" href="/#updates">全部</a></div>
+          <div class="card-b">
+            <ul class="upd">
+              <li><time>09:30</time><span><b>20261125-03</b> 放行，ΔE 0.62</span></li>
+              <li><time>08:10</time><span><b>PP 拉丝</b> 补充四档添加比</span></li>
+              <li><time>昨天</time><span><b>20261124-02</b> 降级注塑</span></li>
+              <li><time>11-23</time><span><b>PC 透光橙</b> 新增光学数据</span></li>
+              <li><time>11-21</time><span><b>ABS 外壳</b> 打样闭环</span></li>
+              <li><time>11-19</time><span><b>电缆护套</b> ESC 对照完成</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="side-note">
+          <b>打板前先确认三件事</b>
+          底材树脂牌号、目标件最小壁厚、是否有浅色接触面。这三项决定载体选择与耐迁移要求，比色卡更早影响结果。
+          <br><br>
+          <a href="/#guide">查看完整配色路径 →</a>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="foot-in">
+    <div class="foot-top">
+      <div>
+        <div class="foot-brand">
+          <svg width="30" height="30" viewBox="0 0 40 40" aria-hidden="true">
+            <rect x="1" y="1" width="38" height="38" rx="11" fill="#12806a"/>
+            <circle cx="14" cy="15" r="4.2" fill="#e0a273"/>
+            <circle cx="25" cy="14" r="3.2" fill="#f2c9a8" opacity=".9"/>
+            <circle cx="19" cy="25" r="4.6" fill="#c8541a"/>
+            <circle cx="28" cy="24" r="2.6" fill="#7fe0c6"/>
+          </svg>
+          <strong>15a13 色母</strong>
+        </div>
+        <p>面向塑料着色工程的橙色母粒资料站，整理载体适配、色差控制、耐温耐迁移与批次检验方法，供配色工程师、工艺人员与采购参考。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容栏目</h4>
+        <a href="/#overview">牌号概览</a>
+        <a href="/#picks">应用方案</a>
+        <a href="/#updates">批次更新</a>
+        <a href="/#cats">分类选型</a>
+        <a href="/#deep">深度解析</a>
+      </div>
+      <div class="foot-col">
+        <h4>技术方向</h4>
+        <a href="/#deep">耐温与热稳定</a>
+        <a href="/#deep">耐迁移评估</a>
+        <a href="/#deep">分散性与过滤值</a>
+        <a href="/#guide">打板与放行</a>
+        <a href="/#related">替代色号比对</a>
+      </div>
+      <div class="foot-col">
+        <h4>社区</h4>
+        <a href="/#comments">工程师评论</a>
+        <a href="/#faq">常见问答</a>
+        <a href="/#news">行业动态</a>
+        <a href="/#timeline">批次时间线</a>
+        <a href="/#voices">用户证言</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>页面内色差、过滤值、添加比例等数据为示例条目，实际以供应商检测报告与实物色板为准。15a13 为内部编码，非国际通用色号。</span>
+      <span>© 2026 15a13 色母资料站 · 内容整理于 2026-11-25</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var fbtns = document.querySelectorAll('.fbtn');
+  var cards = document.querySelectorAll('#pickGrid .pcard');
+  var empty = document.getElementById('pickEmpty');
+  fbtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      fbtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      var f = btn.getAttribute('data-f');
+      var shown = 0;
+      cards.forEach(function(c){
+        var ok = (f === 'all') || (c.getAttribute('data-tag') === f);
+        c.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      empty.classList.toggle('show', shown === 0);
+    });
+  });
+
+  var q = document.getElementById('q');
+  var qbtn = document.getElementById('qbtn');
+  function doSearch(){
+    var kw = (q.value || '').trim().toLowerCase();
+    if(!kw){ return; }
+    var all = document.querySelectorAll('#pickGrid .pcard');
+    var hit = 0;
+    all.forEach(function(c){
+      var txt = c.textContent.toLowerCase();
+      var ok = txt.indexOf(kw) > -1;
+      c.style.display = ok ? '' : 'none';
+      if(ok) hit++;
+    });
+    fbtns.forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-f')==='all' ? 'true':'false'); });
+    empty.textContent = hit === 0 ? '没有找到与“' + q.value + '”相关的 15a13 色母方案，可尝试“注塑”“吹膜”“拉丝”等关键词。' : '';
+    empty.classList.toggle('show', hit === 0);
+    var target = document.getElementById('picks');
+    if(target){ target.scrollIntoView({behavior:'smooth', block:'start'}); }
+  }
+  qbtn.addEventListener('click', doSearch);
+  q.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(); } });
+
+  var chanLinks = document.querySelectorAll('.chan a');
+  chanLinks.forEach(function(a){
+    a.addEventListener('click', function(){
+      chanLinks.forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+})();
+</script>
+</body>
+                  </html>
